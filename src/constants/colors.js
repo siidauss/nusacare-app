@@ -1,0 +1,25 @@
+const C = {
+  primary: "#3B8075",
+  primaryDark: "#008B64",
+  primaryLight: "#E8F5F3",
+  primaryMid: "#3FA796",
+  teal: "#53C5B0",
+  tealLight: "#68DFCE",
+  white: "#FFFFFF",
+  gray50: "#F8FAFA",
+  gray100: "#F0F4F3",
+  gray200: "#D9E6E3",
+  gray400: "#8BA8A3",
+  gray600: "#4A6E69",
+  gray800: "#3E4A3E",
+  text: "#3E4A3E",
+  textSec: "#3E4A3E99",
+  textHint: "#8BA8A3",
+  danger: "#E74C3C",
+  warning: "#F39C12",
+  success: "#27AE60",
+  orange: "#E67E22",
+  border: "#D9E6E3",
+};
+
+export default C;
